@@ -1,0 +1,135 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Header */
+header {
+    background-color: #e23744; /* Zomato red */
+    color: white;
+    padding: 15px 30px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* White Logo Text */
+/* White Logo Text - Bold and Italic */
+.navbar .logo span {
+    font-size: 1.8rem;
+    font-weight: bold;
+    font-style: italic;   /* Added italic */
+    color: white;
+    letter-spacing: 2px;
+}
+
+/* Navigation Links */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ffd700; /* golden hover */
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+}
+
+.hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;   /* Ensures image covers area without stretching */
+    object-position: center;  /* Center the image */
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+
+/* Overlay */
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4); /* dark overlay for readability */
+    z-index: 1;
+}
+
+/* Hero Content */
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 10%; /* left-aligned like Zomato */
+    transform: translateY(-50%);
+    z-index: 2;
+    color: white;
+    max-width: 500px;
+}
+
+/* Headings */
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.hero-content h2 {
+    font-size: 1.2rem;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+/* Search Input */
+.hero-content input {
+    padding: 12px 15px;
+    width: 100%;
+    border-radius: 5px;
+    border: none;
+    margin-bottom: 15px;
+}
+
+/* Order Button */
+.hero-content button {
+    padding: 12px 20px;
+    background-color: #e23744; /* Zomato red */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.hero-content button:hover {
+    background-color: #c12738;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+}
